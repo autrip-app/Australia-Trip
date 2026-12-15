@@ -1,7 +1,7 @@
 {
   "name": "Australia Trip 澳洲自由行",
   "short_name": "Australia Trip",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f6f4ed",
@@ -19,5 +19,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "./"
 }
