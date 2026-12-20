@@ -1,4 +1,4 @@
-const CACHE='australia-trip-v22';
+const CACHE='australia-trip-v24';
 const ASSETS=['./summer.png','./','./index.html','./manifest.webmanifest','./icon-32.png','./icon-180.png','./icon-192.png','./icon-512.png','./share.jpg','./maps/melbourne-free-tram-zone.pdf','./maps/melbourne-tram-network.pdf','./maps/victoria-train-network-sept-2026.pdf','./maps/free-tram-preview.png','./maps/sydney-ferries.pdf','./maps/sydney-light-rail.pdf','./maps/sydney-nye-north.pdf','./maps/sydney-nye-preview.png','./maps/sydney-trains-preview.png','./maps/sydney-trains.pdf'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('australia-trip-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
